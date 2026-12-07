@@ -1,0 +1,2 @@
+SushiClass · Mi pedido
+Publica los archivos de esta carpeta en un alojamiento estático HTTPS (por ejemplo GitHub Pages o Firebase Hosting). Abre la URL desde Safari y pulsa Compartir > Añadir a pantalla de inicio. Tras la primera carga completa, funciona sin conexión. El historial y pedido actual se guardan en localStorage del dispositivo; no se sincronizan entre dispositivos. Exporta el historial como texto para conservarlo fuera del navegador. La app no envía pedidos al restaurante. La carta original indica 10 raciones por ronda: la app avisa y permite confirmar el exceso.
